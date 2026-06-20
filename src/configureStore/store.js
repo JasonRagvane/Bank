@@ -1,4 +1,4 @@
-import { createStore } from "../redux/createStore";
+import { createStore } from "redux";
 import { accountReducer } from "../reducer/accountReducer";
 
 const initialState = { balance: 0 };
